@@ -1,0 +1,19 @@
+import { Button } from "@/components/ui/button"
+
+export default function Home() {
+  return (
+    <main className="flex flex-col items-center justify-center min-h-screen bg-green-50">
+      <h1 className="text-4xl font-bold text-green-900 mb-4">
+        Friends of the Public Garden
+      </h1>
+      <p className="text-lg text-gray-700 mb-6">
+        Preserving and celebrating Boston’s iconic parks — The Public Garden,
+        Boston Common, and Commonwealth Avenue Mall.
+      </p>
+      <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white">
+        Donate Now
+      </Button>
+    </main>
+  )
+}
+
